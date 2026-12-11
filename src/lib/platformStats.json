@@ -5,13 +5,13 @@
     "stars": 132
   },
   "leetcode": {
-    "solved": 514,
+    "solved": 519,
     "rating": 2060
   },
   "codechef": {},
-  "lastUpdated": "2026-12-10T19:12:39.571Z",
+  "lastUpdated": "2026-12-11T20:26:30.686Z",
   "sources": {
-    "github": true,
+    "github": false,
     "leetcode": true,
     "codechef": true
   }
