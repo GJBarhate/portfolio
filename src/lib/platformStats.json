@@ -9,9 +9,9 @@
     "rating": 2060
   },
   "codechef": {},
-  "lastUpdated": "2026-12-14T20:24:00.947Z",
+  "lastUpdated": "2026-12-16T00:00:05.219Z",
   "sources": {
-    "github": false,
+    "github": true,
     "leetcode": true,
     "codechef": true
   }
